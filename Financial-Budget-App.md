@@ -39,6 +39,32 @@ Then finally the group's planning document is also included where it mentions th
 For ITR2:
 
 We added new features: 
-1
+1. Log In and Registration with the revamped UI
+2. Viewing the transactions in terms of graphs
+3. Saving everything on the database
+4. Unit tests
+
+**1. Log In and Registration**
+
+For the feature, since the UI has been revamped, the user can now log in with their email and password so that each database is saved within each account so that the specific account can only see their transactions. If the user does not already have an account they can register with their email and then a password to register an account.
+
+**2. Viewing the transactions in terms of graphs**
+
+In the analytics tab, users will be able to view all of their financial data in the form of graphs. They can see how much they are earning vs how much they are spending over time. All of this data is being pulled from the database we created.
+
+**3. Saving everything on the database**
+
+As part of iteration 2, we were required to implement a database for our app. In fact we have 2 tables setup for our app where 1 stores the user's email and password and 1 for all of their transaction. The table storing the user's email and password is for logging in where we compare the email and password to the email and password saved in the database to see if they are allowed to log in or not. The table of transactions is also specific to only associated account so if a new account is created then the table of transaction is empty since 1 table is associated to 1 account. The table of transactions is also used in the analytics tab where graphs are displayed based on the data pulled. 
+
+**4. Unit Tests**
+
+The last part was unit tests where integration tests were written to test all of the components working together and individual unit tests to assess if the individual components work.
+
+**Too Add*
+
+We will add the ability to read csv files but the development is delayed a bit because the code will not work properly at the moment but the feature will be implemented as soon as possible.
+
+
+
 
 
