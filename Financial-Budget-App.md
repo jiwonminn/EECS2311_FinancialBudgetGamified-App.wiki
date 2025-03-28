@@ -1,3 +1,5 @@
+### ITR 1:
+
 For the Iteration 1 submission, we've added 5 different features based on the user story given to use in our meeting with the client.
 
 These features are:
@@ -36,7 +38,7 @@ A log is also included where each member will log their progress and tasks that 
 Then finally the group's planning document is also included where it mentions the group's vision statement of what we hope this app will become and how we will determine the success of it. This iteration's of the client's detailed user stories are included with the big 3 user stories as well.
 
 
-For ITR2:
+### For ITR2:
 
 We added new features: 
 1. Log In and Registration with the revamped UI
@@ -64,7 +66,7 @@ The last part was unit tests where integration tests were written to test all of
 
 We will add the ability to read csv files but the development is delayed a bit because the code will not work properly at the moment but the feature will be implemented as soon as possible.
 
-
+### ITR 3:
 
 
 
