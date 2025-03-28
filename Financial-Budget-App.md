@@ -68,19 +68,19 @@ We will add the ability to read csv files but the development is delayed a bit b
 
 ### ITR 3
 
-**1. Implemented a Financial Tips Section
+**1. Implemented a Financial Tips Section**
 
 In iteration 3 we implemented a financial tips section where users can use it to improve their financial literacy, when the user clicks on the financial tip tab they can click on one of the 5 categories which will take to another page that contains a full list of financial tips related to the category.
 
-**2. Implemented the xp bar and quest
+**2. Implemented the xp bar and quest**
 
 We also implemented a xp bar where users will be able to level up depending on how much xp they have. In order to obtain the xp they will need to do the quests in the quest tab. There are different quests based on the different categories, such as daily quests where the user can complete them daily to get xp, weekly quests where the user can complete them weekly and the special quest where they can only be done once. Each quest also has a progress bar where it helps the user identify their progress on that specific quest.
 
-**3. Leaderboard
+**3. Leaderboard**
 
 From the previous feature of the xp bar and the user's level, we also implemented a leaderboard where users' can compete against other users to the top spot. It allows user's to compare their progress with other users as well.
 
-**4. Quiz Section
+**4. Quiz Section**
 
 If the user wants to test their financial literacy, well they can because for this iteration we also implemented a quiz section. There are 6 different quiz categories for the user to choose from and if they pick a category then they will start the multiple choice quiz where each quiz has at least 5 questions. At the end of the quiz, the user can see how they did.
 
