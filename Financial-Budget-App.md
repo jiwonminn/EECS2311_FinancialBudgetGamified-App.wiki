@@ -84,6 +84,10 @@ From the previous feature of the xp bar and the user's level, we also implemente
 
 If the user wants to test their financial literacy, well they can because for this iteration we also implemented a quiz section. There are 6 different quiz categories for the user to choose from and if they pick a category then they will start the multiple choice quiz where each quiz has at least 5 questions. At the end of the quiz, the user can see how they did.
 
+**5. User Profile and Password Update**
+
+The user can click on the character icon on the top left if they want to view their profile. Here they will see their basic information of their account such as their email and the current password. If the user would like to change their password then they can set a new password. 
+
 
 
 
